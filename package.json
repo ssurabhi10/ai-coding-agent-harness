@@ -1,0 +1,26 @@
+{
+  "name": "ai-coding-agent-harness",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Minimal engineering harness for reliable AI-assisted coding workflows (OpenCode + Kimi).",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "verify": "tsx scripts/verify.ts",
+    "metrics:summary": "tsx scripts/metrics-summary.ts"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.0.0",
+    "@types/node": "^20.0.0",
+    "eslint": "^9.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.6.0",
+    "typescript-eslint": "^8.0.0",
+    "vitest": "^4.1.12"
+  }
+}

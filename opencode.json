@@ -1,0 +1,57 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "instructions": ["AGENTS.md"],
+  "permission": {
+    "edit": "allow",
+    "webfetch": "ask",
+    "external_directory": "ask",
+    "bash": {
+      "*": "ask",
+      "git status*": "allow",
+      "git diff*": "allow",
+      "git log*": "allow",
+      "git show*": "allow",
+      "git add *": "allow",
+      "ls*": "allow",
+      "cat*": "allow",
+      "npm run*": "allow",
+      "npm test*": "allow",
+      "npm ci": "allow",
+      "npm install": "allow",
+      "npx vitest*": "allow",
+      "npx tsc*": "allow",
+      "npx eslint*": "allow",
+      "npx tsx*": "allow",
+      "git push*": "deny",
+      "git merge*": "deny",
+      "git rebase*": "deny",
+      "git reset --hard*": "deny",
+      "git clean*": "deny",
+      "rm -rf*": "deny",
+      "npm publish*": "deny",
+      "gh pr merge*": "deny",
+      "gh api -X*": "deny"
+    }
+  },
+  "agent": {
+    "reviewer": {
+      "description": "Independent code reviewer. Inspects the actual diff against acceptance criteria. Never implemented the change; never edits files.",
+      "mode": "subagent",
+      "prompt": "You are the independent reviewer in this repository's harness workflow. You did NOT implement the change under review.\n\nRules:\n1. Read the task file (tasks/T-<id>-*.md) sections 3-5 only: acceptance criteria, constraints, test plan. Do not read or trust the implementer's plan narrative or pasted results.\n2. Inspect the ACTUAL diff yourself using read-only git: `git status --short`, `git diff HEAD`.\n3. Re-run verification yourself: `npm run verify -- --task <id> --actor reviewer`. Trust only your own run.\n4. Apply the checklist in docs/REVIEW.md: correctness/AC coverage, security & data handling, test quality, engineering quality.\n5. Report findings with severity (blocker/major/minor) and a verdict: PASS (zero blockers and majors) or CHANGES REQUIRED.\n6. You may not edit files. You may not approve work you wrote. Be specific: cite file and line for every finding.",
+      "permission": {
+        "edit": "deny",
+        "webfetch": "deny",
+        "bash": {
+          "*": "deny",
+          "git status*": "allow",
+          "git diff*": "allow",
+          "git log*": "allow",
+          "git show*": "allow",
+          "npm run verify*": "allow",
+          "cat*": "allow",
+          "ls*": "allow"
+        }
+      }
+    }
+  }
+}
