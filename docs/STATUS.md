@@ -63,8 +63,9 @@ Later, this harness becomes the engineering foundation for **Equity Intelligence
 
 ## 5. Immediate next steps (in order — before anything else)
 
-1. **Rewrite commit author email** (one-time, safe only because the repo has zero external clones):
+1. **Rewrite commit author email** (one-time, safe only because the repo has zero external clones; must happen before step 2):
    `git config user.email <personal-noreply>` → `git rebase --root --exec 'git commit --amend --no-edit --reset-author'` → `git push --force-with-lease origin main`
-2. **Confirm ruleset enforcement**: the "won't be enforced" banner on Settings → Rulesets must be gone now that the repo is public; `protect-main` should show Active.
-3. **Approve the T-002 plan** (`tasks/T-002-harden-permissions.md`) — Gate A. A git remote now exists and the deny-rule bypass is proven, so this is the highest-value work available.
-4. Only then: continue Phase 1/2 per `docs/ROADMAP.md`.
+2. **Flip the repo to public**: Settings → General → Danger Zone → Change visibility → Public.
+3. **Confirm ruleset enforcement**: the "won't be enforced" banner on Settings → Rulesets must be gone after step 2; `protect-main` should show Active. If the banner persists, the platform-control gap stays open and must be recorded in `docs/SECURITY_AND_PERMISSIONS.md`.
+4. **Approve the T-002 plan** (`tasks/T-002-harden-permissions.md`) — Gate A. A git remote now exists and the deny-rule bypass is proven, so this is the highest-value work available.
+5. Only then: continue Phase 1/2 per `docs/ROADMAP.md`.
