@@ -69,5 +69,5 @@ Independent reviewer: separate subagent session `ses_d4d3b5ec4ffezaZ4H8QNhnGaRX`
 - **Review rounds / findings:** 1 round, 2 findings (0 blockers, 0 majors, 2 minors — both adopted)
 - **Fix iterations:** 1
 - **Human approval status:** pending (Gate B — merge is human-only)
-- **Model:** growwcorp/fireworks/Kimi_K3 (implementer); reviewer = separate subagent session
+- **Model:** Kimi K3 (implementer); reviewer = separate subagent session
 - **Tokens / cost:** unavailable — manual fallback (no programmatic capture yet; spike S1 resolved as "not yet wired")
