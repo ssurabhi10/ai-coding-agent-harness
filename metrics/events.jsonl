@@ -6,3 +6,4 @@
 {"v":1,"ts":"2026-12-26T17:50:01.331Z","task":"T-001","event":"verify","actor":"agent","stage":"verify","result":"pass","duration_ms":1794,"details":{"steps":[{"name":"lint","exitCode":0,"durationMs":768},{"name":"typecheck","exitCode":0,"durationMs":556},{"name":"test","exitCode":0,"durationMs":470}]}}
 {"v":1,"ts":"2026-12-26T18:19:14.933Z","task":"T-001","event":"review_round","actor":"reviewer","round":1,"findings":2,"details":{"blockers":0,"majors":0,"minors":2,"verdict":"PASS","session":"ses_d4d3b5ec4ffezaZ4H8QNhnGaRX"}}
 {"v":1,"ts":"2026-12-26T18:19:14.934Z","task":"T-001","event":"fix_applied","actor":"agent","details":{"findings_addressed":2,"note":"both minor findings adopted: MAX_INPUT_LENGTH guard + non-Latin script tests"}}
+{"v":1,"ts":"2026-12-31T11:13:32.465Z","task":"T-002","event":"task_created","actor":"agent","details":{"title":"harden permission layer","risk":"medium","source":"MVP audit findings A1 A2 B1 B2 C1"}}

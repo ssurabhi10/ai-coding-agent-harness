@@ -50,6 +50,7 @@ Items marked *(Phase 1)* do not exist yet — only documentation exists today.
 
 ## Docs index
 
+- [Project Status](docs/STATUS.md) — current state, features, and immediate next steps
 - [Product Requirements](docs/PRODUCT_REQUIREMENTS.md)
 - [Architecture](docs/ARCHITECTURE.md)
 - [Workflow](docs/WORKFLOW.md)
