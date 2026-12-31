@@ -1,6 +1,6 @@
 # Project Status — AI Coding Agent Harness
 
-Last updated: 2026-12-31 · Repo state: MVP complete, published (public), hardening phase next
+Last updated: 2026-12-31 · Repo state: MVP complete, pushed to GitHub (currently PRIVATE — public flip pending), hardening phase next
 
 ## 1. About this project
 
@@ -53,11 +53,12 @@ Later, this harness becomes the engineering foundation for **Equity Intelligence
 
 ## 4. Current status
 
-- ✅ Phase 0 (docs & scope) and MVP **complete**; published to GitHub (public) on 2026-12-31
+- ✅ Phase 0 (docs & scope) and MVP **complete**; pushed to GitHub on 2026-12-31 (**repo still PRIVATE** — user intends to flip to public; verified 404 on public URL at last update)
 - ✅ T-001 example task: full workflow demonstrated end-to-end with independent review
 - ✅ MVP audit complete: findings documented, critical items identified honestly
 - 🟡 **T-002 (permission hardening): planned, awaiting human plan-approval (Gate A)**
-- 🟡 Branch protection: `protect-main` ruleset created (4 rules); enforcement activates with public visibility
+- 🟡 Branch protection: `protect-main` ruleset created (4 rules) but **NOT enforced while private** (GitHub Free limitation, confirmed via settings banner); enforcement should activate on public flip — verify banner is gone
+- ⚠️ Commit author email still the corporate address; rewrite is step 1 below and must happen **before** the public flip
 - ⚠️ Known open risks (documented, fix planned in T-002): shell-indirection bypass of deny rules; agent can edit its own permission config; reviewer events currently recorded by implementer
 
 ## 5. Immediate next steps (in order — before anything else)
